@@ -1,0 +1,73 @@
+
+[
+  {
+    "id": 1,
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "genre": "Pop",
+    "duration": 263
+  },
+  {
+    "id": 2,
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "genre": "Pop",
+    "duration": 200
+  },
+  {
+    "id": 3,
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "genre": "Pop",
+    "duration": 234
+  },
+  {
+    "id": 4,
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "genre": "Rock",
+    "duration": 204
+  },
+  {
+    "id": 5,
+    "title": "Let Her Go",
+    "artist": "Passenger",
+    "genre": "Acoustic",
+    "duration": 252
+  },
+  {
+    "id": 6,
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "genre": "Pop",
+    "duration": 285
+  },
+  {
+    "id": 7,
+    "title": "Counting Stars",
+    "artist": "OneRepublic",
+    "genre": "Pop Rock",
+    "duration": 257
+  },
+  {
+    "id": 8,
+    "title": "Numb",
+    "artist": "Linkin Park",
+    "genre": "Rock",
+    "duration": 186
+  },
+  {
+    "id": 9,
+    "title": "Faded",
+    "artist": "Alan Walker",
+    "genre": "Electronic",
+    "duration": 212
+  },
+  {
+    "id": 10,
+    "title": "Stay",
+    "artist": "The Kid LAROI",
+    "genre": "Pop",
+    "duration": 141
+  }
+]
