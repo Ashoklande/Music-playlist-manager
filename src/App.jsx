@@ -4,7 +4,7 @@ import { getSongs } from "./services/songService";
 import { Loading } from "./components/layout/Loading";
 import { Error } from "./components/layout/Error";
 import { Button } from "./components/common/Button";
-import { SongRow } from "./components/Songrow";
+import { SongRow } from "./components/SongRow";
 import PlaylistRow from "./components/PlaylistRow";
 import InputBox from "./components/common/InputBox";
 
