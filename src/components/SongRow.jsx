@@ -1,7 +1,7 @@
 import React from "react";
-import { Button } from "./common/Button";
 
-export const Songrow = ({
+
+export const SongRow = ({
   song,
   playSong,
   addSongToPlaylist,

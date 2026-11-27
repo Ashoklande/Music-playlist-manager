@@ -1,10 +1,10 @@
 
 import { useEffect, useState } from "react";
-import { getSongs } from "./services/Songservice";
+import { getSongs } from "./services/songService";
 import { Loading } from "./components/layout/Loading";
 import { Error } from "./components/layout/Error";
 import { Button } from "./components/common/Button";
-import { Songrow } from "./components/Songrow";
+import { SongRow } from "./components/Songrow";
 import PlaylistRow from "./components/PlaylistRow";
 import InputBox from "./components/common/InputBox";
 
@@ -486,7 +486,7 @@ function App() {
             {filteredSongs.length > 0 ? (
               filteredSongs.map((song) => (
                 //Each Row of song 
-                <Songrow 
+                <SongRow 
                 key={song.id}
                 addSongToPlaylist={addSongToPlaylist}
                 playSong={playSong}
