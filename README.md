@@ -133,4 +133,9 @@ If I had more time to extend this project, I would consider the following improv
 
 This project demonstrates React component-based development, state management, reusable components, API data fetching, Local Storage, and responsive UI design.
 
-The main goal was to create a simple and user-friendly music playlist management application while keeping the code organized and reusable.
+The main goal was to create a simple and user-friendly music playlist management application while keeping the code organized and reusable
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a5b458a1-65f4-482c-a256-81ecf04a4587" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/71ca4178-3699-4012-84f8-ba7c74dcc997" />
+
+.
